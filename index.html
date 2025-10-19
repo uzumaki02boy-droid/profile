@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do You Love Your Brother Vinayak?</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background-color: #ffdce0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .img-box {
+      margin-bottom: 15px;
+    }
+
+    .img-box img {
+      width: 150px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      position: relative;
+    }
+
+    button {
+      padding: 10px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    #yes {
+      background-color: #ff5c8a;
+      color: white;
+    }
+
+    #no {
+      background-color: #f2f2f2;
+      color: #333;
+    }
+
+    #yes:hover {
+      transform: scale(1.1);
+    }
+
+    #no:hover {
+      background-color: #ffb3c6;
+    }
+
+    .message {
+      margin-top: 25px;
+      font-size: 22px;
+      color: #e60073;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-box">
+      <!-- 🔹 Add your image file here -->
+      <img src="your-image.jpg" alt="Cute Image">
+      <!-- Replace 'your-image.jpg' with your file name -->
+    </div>
+
+    <h1>Do you love your brother Vinayak?</h1>
+
+    <div class="btn-container">
+      <button id="yes">Yes</button>
+      <button id="no">No</button>
+    </div>
+
+    <div class="message" id="message">Aww 🥰 Vinayak loves you too!</div>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yes");
+    const noBtn = document.getElementById("no");
+    const msg = document.getElementById("message");
+
+    // Make "No" button move away on hover
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    // Show message when "Yes" is clicked
+    yesBtn.addEventListener("click", () => {
+      msg.style.display = "block";
+      yesBtn.style.display = "none";
+      noBtn.style.display = "none";
+    });
+  </script>
+</body>
+</html>
